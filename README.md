@@ -1,4 +1,4 @@
-# Bruno da Silva
+# Bruno Silva
 
 **Engenheiro de Campo na Philips | Engenheiro Eletricista | Ultrassonografia e Imagens Médicas**
 
