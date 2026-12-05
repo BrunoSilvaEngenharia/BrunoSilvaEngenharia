@@ -1,4 +1,4 @@
-# Antonio Ricardo Bruno da Silva
+# Bruno da Silva
 
 **Engenheiro de Campo na Philips | Engenheiro Eletricista | Ultrassonografia e Imagens Médicas**
 
