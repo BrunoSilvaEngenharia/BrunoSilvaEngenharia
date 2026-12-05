@@ -1,16 +1,13 @@
-## Hi there 👋
+# Bruno Silva
 
-<!--
-**AntonioBruno/AntonioBruno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Engenheiro de Campo na Philips | Engenheiro Eletricista | Ultrassonografia e Imagens Médicas**
 
-Here are some ideas to get you started:
+Comecei na eletrônica hospitalar, passei pela supervisão de engenharia clínica e hoje atuo no diagnóstico e no suporte técnico a sistemas de ultrassonografia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Formação e próximos passos
+
+Meu plano de estudos 2026–2028 abrange engenharia de software, inteligência artificial e computação científica e quântica. Meu objetivo é aplicar esses conhecimentos à IA em saúde, com foco em imagens médicas.
+
+## Engenharia na Prática
+
+Neste GitHub, vou compartilhar projetos desenvolvidos durante a formação, com código, decisões técnicas e instruções para reproduzir os resultados.
